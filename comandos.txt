@@ -1,0 +1,11 @@
+
+git add . 
+para adicionar alteração
+
+
+git commit -m "add arquivo de variaveis" 
+comentando alteração
+
+
+git push subir 
+alteração para git hub
